@@ -1,0 +1,18 @@
+{
+  "name": "IronTrack Pro - Gym Tracker",
+  "short_name": "IronTrack",
+  "description": "5-Day Gym Split Progress Tracker with PRs, Volume, Rest Timer & Plate Calculator",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
